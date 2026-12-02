@@ -1,0 +1,32 @@
+Rock Frequencies
+Listen to InputId
+Until InputId is nothing
+    Let Count be Frequencies at InputId
+    If Count is mysterious let Count be 0
+    Let Frequencies at InputId be Count with 1
+    Listen to InputId
+Yeah
+
+ProductOfThree takes Counts and Direction
+    Rock EmptyMap
+    Let Remaining be Counts without EmptyMap
+    Let Product be 1
+    For Pick in 3
+        Let BestRank be 0
+        Let SelectedId be nothing
+        For CandidateId and Count of Remaining
+            Let Rank be Count times Direction
+            If SelectedId is nothing or Rank is higher than BestRank
+                Let BestRank be Rank
+                Let SelectedId be CandidateId
+            Oh
+        Yeah
+        Forget Remaining at SelectedId
+        Cast SelectedId with 10
+        Let Product be Product times SelectedId
+    Yeah
+    Give back Product
+Yeah
+
+Shout ProductOfThree taking Frequencies, 1
+Shout ProductOfThree taking Frequencies, -1
